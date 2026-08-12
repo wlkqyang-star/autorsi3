@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Resumable recovery">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#101b3f" stroke="#2f4d98" stroke-width="3"/>
+  <path d="M11 34h10l5-13 8 25 6-17 4 5h9" fill="none" stroke="#32d8f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 14h12m-6-6v12" stroke="#ffc938" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use AutoRSI, please cite it using this metadata."
+title: "AutoRSI: Proof-carrying evolutionary search for bounded software improvement"
+type: software
+authors:
+  - name: "AutoRSI Contributors"
+version: 0.1.0
+date-released: 2026-08-10
+license: Apache-2.0

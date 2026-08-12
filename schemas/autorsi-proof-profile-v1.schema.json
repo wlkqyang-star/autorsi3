@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:autorsi:proof-profile:v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["profile", "bindings", "reward"],
+  "properties": {
+    "profile": {"const": "autorsi-proof-profile/1"},
+    "bindings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["artifact", "parents", "operator", "contract", "evaluator", "metric", "seed", "dataset_commitment", "hidden_commitment", "budget", "evaluation_epoch", "replay_manifest"],
+      "properties": {
+        "artifact": {"$ref": "#/$defs/digest"},
+        "parents": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/digest"}},
+        "operator": {"type": "string", "minLength": 1},
+        "contract": {"$ref": "#/$defs/digest"},
+        "evaluator": {"$ref": "#/$defs/digest"},
+        "metric": {"$ref": "#/$defs/digest"},
+        "seed": {"$ref": "#/$defs/digest"},
+        "dataset_commitment": {"$ref": "#/$defs/digest"},
+        "hidden_commitment": {"$ref": "#/$defs/digest"},
+        "budget": {"$ref": "#/$defs/digest"},
+        "evaluation_epoch": {"$ref": "#/$defs/digest"},
+        "replay_manifest": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "reward": {
+      "type": "object", "additionalProperties": false,
+      "required": ["direction", "aggregate", "raw_evidence"],
+      "properties": {
+        "direction": {"enum": ["maximize", "minimize"]},
+        "aggregate": {"type": "number"},
+        "raw_evidence": {"const": "evidence/raw-results.json"},
+        "tolerance": {"type": "number", "minimum": 0}
+      }
+    }
+  },
+  "$defs": {"digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="28" viewBox="0 0 144 28" role="img" aria-label="Release version 0.1.0">
+  <rect width="144" height="28" rx="7" fill="#15213d"/>
+  <rect width="34" height="28" rx="7" fill="#6b3ce7"/>
+  <path d="M17 6 9 10v8l8 4 8-4v-8Zm0 3 5 2.5-5 2.5-5-2.5Zm-6 5 5 2.5v3l-5-2.5Zm7 5.5v-3l5-2.5v3Z" fill="#fff"/>
+  <text x="43" y="19" fill="#f6f8ff" font-family="Arial,sans-serif" font-size="12" font-weight="700">release v0.1.0</text>
+</svg>

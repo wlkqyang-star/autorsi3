@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Bounded evolution">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#101b3f" stroke="#2f4d98" stroke-width="3"/>
+  <path d="M16 32h14m0 0 11-12m-11 12 11 12" fill="none" stroke="#32d8f5" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="15" cy="32" r="6" fill="#ffc938"/>
+  <circle cx="31" cy="32" r="6" fill="#8b5cf6"/>
+  <circle cx="46" cy="18" r="6" fill="#32d8f5"/>
+  <circle cx="46" cy="46" r="6" fill="#32d8f5"/>
+</svg>
